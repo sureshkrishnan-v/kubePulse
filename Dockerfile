@@ -3,7 +3,7 @@
 # Stage 2: Minimal distroless runtime image
 
 # ========== Builder Stage ==========
-FROM golang:1.22-bookworm AS builder
+FROM golang:1.25-bookworm AS builder
 
 # Install BPF build dependencies
 RUN apt-get update && apt-get install -y --no-install-recommends \
